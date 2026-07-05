@@ -1,0 +1,11 @@
+{
+  "name": "Road Quality and Hazard Reporter",
+  "description": "Identify potholes, track real-time geolocation, rate road quality, and auto-tag hazard alerts for shared road safety.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
